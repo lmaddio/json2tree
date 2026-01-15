@@ -1,0 +1,81 @@
+.json-editor {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  overflow: hidden;
+}
+
+.editor-toolbar {
+  display: flex;
+  gap: 8px;
+  padding: 10px 15px;
+  background: rgba(0, 0, 0, 0.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.toolbar-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: rgba(255, 255, 255, 0.8);
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.toolbar-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+.editor-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+}
+
+.editor-textarea {
+  flex: 1;
+  width: 100%;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.3);
+  border: none;
+  color: #a8e6cf;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  resize: none;
+  outline: none;
+  transition: background 0.2s ease;
+}
+
+.editor-textarea::placeholder {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.editor-textarea:focus {
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.editor-textarea.has-error {
+  color: #ff8a80;
+  background: rgba(255, 0, 0, 0.05);
+}
+
+.error-message {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 15px;
+  background: rgba(255, 71, 87, 0.15);
+  border-top: 1px solid rgba(255, 71, 87, 0.3);
+  color: #ff6b6b;
+  font-size: 0.85rem;
+}
+
+.error-icon {
+  font-size: 1rem;
+}
